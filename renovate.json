@@ -1,0 +1,15 @@
+{
+    "extends": ["config:base"],
+    "rangeStrategy": "bump",
+    "semanticCommits": "enabled",
+    "packageRules": [
+        {
+            "matchUpdateTypes": ["minor", "patch"],
+            "automerge": true
+        },
+        {
+            "matchUpdateTypes": ["major"],
+            "automerge": false
+        }
+    ]
+}
